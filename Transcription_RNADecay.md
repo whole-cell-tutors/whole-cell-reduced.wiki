@@ -10,8 +10,11 @@ This page describes how to build the transcription and rna decay submodules.
 
 # Building the models
 The process of generating SBML models from the spreadsheet data proceeds through the following procedure:
-* Read species spreadsheet as CSV
-* Extract species properties and convert to Antimony species
-* Read reactions spreadsheet as CSV
-* Extract reactions and convert to Antimony representation
-* Convert the Antimony (.sb) file to SBML (.xml)
+* Part 1:
+  * Read species spreadsheet as CSV
+  * Extract species properties and convert to Antimony species
+  * Read reactions spreadsheet as CSV
+  * Extract reactions and convert to Antimony representation
+* Part 2:
+  * Convert the Antimony (.sb) file to SBML (.xml)
+For transcription, Part 1 is handled by [build_model_transcription.py](https://github.com/0u812/wc2_transcription/blob/master/model-builders/build_model_transcription.py), whereas Part 2 is handled by [transcription_convert_to_sbml.py](https://github.com/0u812/wc2_transcription/blob/master/model-builders/transcription_convert_to_sbml.py)

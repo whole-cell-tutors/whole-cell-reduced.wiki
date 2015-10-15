@@ -1,4 +1,4 @@
-`$MODULENAME` \in {tRNAAminoacylation,MacromolecularComplexation}
+`$MODULENAME` ∈ {`tRNAAminoacylation`, `MacromolecularComplexation`}
 
 ## files
 * `module-generator.pl` : perl script to build the sbml model

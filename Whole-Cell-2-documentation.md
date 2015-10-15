@@ -2,7 +2,7 @@
 Please follow the links below to get to the documentation for each submodule:
 * [Transcription / RNA Decay](https://github.com/whole-cell-tutors/whole-cell-reduced/wiki/Transcription_RNADecay)
 * [Metabolism](https://github.com/whole-cell-tutors/whole-cell-reduced/blob/master/Metabolism/README.md)
-* [[tRNAAminoacylation / MacromolecularComplexation]]
+* [tRNAAminoacylation / MacromolecularComplexation](https://github.com/whole-cell-tutors/whole-cell-reduced/wiki/tRNAAminoacylation----MacromolecularComplexation)
 
 ## What did we do? 
 

@@ -1,12 +1,11 @@
-# Whole Cell II -- Results
-
+# Access to documentation of submodules
 Please follow the links below to get to the documentation for each submodule:
 * [Transcription / RNA Decay](https://github.com/whole-cell-tutors/whole-cell-reduced/wiki/Transcription_RNADecay)
 * [[tRNAAminoacylation / MacromolecularComplexation]]
 
-# Whole Cell II -- what did we do? 
+# Overview -- what did we do? 
 
-## Day I: Getting the biology right / integration
+### Day I: Getting the biology right / integration
 
 We have gone forward with coding Jonathan Karr's proposal for a reduced model, as described in the documents he had shared through Google drive. We decided that in the reduced model there is no point in separating the modules that are run with the Gillespie SSA (everything except metabolism), so these will be one big module, and metabolism will be the other. 
 
@@ -17,7 +16,8 @@ Then we split ourselves in four groups and were creating code that produces the 
 
 The integration+metabolism group has been working on a scheme to update each of the submodels (metabolism and the rest).
 
-## Day 2 
+### Day 2: Finalising submodules and integration schemes
+ 
 We finished the SBML for the Metabolism module and for the 8 submodules. We did not manage to integrate SSA with Metabolism, but almost managed to merge the 8 submodules of the SSA part. No testing has been done so far. 
 
 ## COMBINE days

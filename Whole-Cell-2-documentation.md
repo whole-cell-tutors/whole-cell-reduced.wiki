@@ -1,9 +1,9 @@
-# Access to documentation of submodules
+## Submodules
 Please follow the links below to get to the documentation for each submodule:
 * [Transcription / RNA Decay](https://github.com/whole-cell-tutors/whole-cell-reduced/wiki/Transcription_RNADecay)
 * [[tRNAAminoacylation / MacromolecularComplexation]]
 
-# Overview -- what did we do? 
+## What did we do? 
 
 ### Day I: Getting the biology right / integration
 
@@ -20,7 +20,7 @@ The integration+metabolism group has been working on a scheme to update each of 
  
 We finished the SBML for the Metabolism module and for the 8 submodules. We did not manage to integrate SSA with Metabolism, but almost managed to merge the 8 submodules of the SSA part. No testing has been done so far. 
 
-## COMBINE days
+### COMBINE days
 The SSA model is now merged. It has on the order of 5000 reactions and we are reasonably confident it will run. libSBML has been used to validate the SSA model (success). 
 
-# Whole Cell II -- Participants 
+## Whole Cell II -- Participants 

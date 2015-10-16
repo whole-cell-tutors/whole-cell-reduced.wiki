@@ -4,7 +4,9 @@ Both events were funded by the Volkswagen Foundation.
 [General documentation of the workshop](https://github.com/whole-cell-tutors/whole-cell-reduced/wiki/Whole-Cell-2-documentation)
 
 Please follow the links below to get to the documentation for each submodule and to learn how to generate the SBML code for them:
-* [Transcription / RNA Decay](https://github.com/whole-cell-tutors/whole-cell-reduced/wiki/Transcription_RNADecay)
+
 * [Metabolism](https://github.com/whole-cell-tutors/whole-cell-reduced/blob/master/Metabolism/README.md)
-* [tRNAAminoacylation / MacromolecularComplexation](https://github.com/whole-cell-tutors/whole-cell-reduced/wiki/tRNAAminoacylation----MacromolecularComplexation)
+* [Transcription / RNA Decay](https://github.com/whole-cell-tutors/whole-cell-reduced/wiki/Transcription_RNADecay)
+* [Translation / ProteinDecay](https://github.com/whole-cell-tutors/whole-cell-reduced/wiki/Translation_ProteinDecay)
 * [protein translocation](https://github.com/whole-cell-tutors/whole-cell-reduced/blob/master/ProteinTranslocation/README.md) 
+* [tRNAAminoacylation / MacromolecularComplexation](https://github.com/whole-cell-tutors/whole-cell-reduced/wiki/tRNAAminoacylation----MacromolecularComplexation)

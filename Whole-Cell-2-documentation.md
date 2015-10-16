@@ -2,16 +2,16 @@
 
 We have gone forward with coding Jonathan Karr's proposal for a reduced model, as described in the documents he had shared through Google drive. We decided that in the reduced model there is no point in separating the modules that are run with the Gillespie SSA (everything except metabolism), so these will be one big module, and metabolism will be the other. 
 
-Within the Metabolism/integration group, discussions evolved around a good integration scheme (both for the integration of two modules [SSA -- Metabolism] and for the integration of the 8 submodules that were part of the SSA bit). 
+Within the Metabolism/integration group, discussions evolved around a good integration scheme (both for the integration of two modules [SSA -- Metabolism] and for the integration of the 8 submodules with the Metabolism). 
 
 Within the everything-else group we spent some time deciding what should be the kinetic rate-laws for each of the reaction types. The summary of this is in a [Google doc](https://docs.google.com/document/d/1grL-bWgBCB-ClEynaPf30o72XefrWyZwJN-TXorJR3c/edit?usp=sharing).
-Then we split ourselves in four groups and were creating code that produces the SBML for each of the 8 modules. 
+Then we split ourselves in four groups and were creating code that produces the SBML for each of the 7 modules. 
 
 The integration+metabolism group has been working on a scheme to update each of the submodels (metabolism and the rest).
 
 ### Day 2: Finalising submodules and integration schemes
  
-We finished the SBML for the Metabolism module and for the 8 submodules. We did not manage to integrate SSA with Metabolism, but almost managed to merge the 8 submodules of the SSA part. No testing has been done so far. 
+We finished the SBML for the 8 submodules. We did not manage to integrate the merged SSA with Metabolism, but almost managed to merge the 7 submodules of the SSA part. No testing has been done so far. 
 
 ### COMBINE days
 The SSA model is now merged. It has on the order of 5000 reactions and we are reasonably confident it will run. libSBML has been used to validate the SSA model (success). 

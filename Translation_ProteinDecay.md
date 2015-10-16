@@ -3,7 +3,7 @@ Here there is additional information on files in [Translation](https://github.co
 
 ## TODO list
 Task [person working on this task] [status]
-* Include SBO terms in 
+* Include SBO terms in both Translation and decay
 * 
 
 

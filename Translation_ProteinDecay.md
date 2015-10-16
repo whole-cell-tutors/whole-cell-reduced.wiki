@@ -3,7 +3,7 @@ Here there is additional information on files in [Translation](https://github.co
 
 ## TODO list
 Task [person working on this task] [status][due]
-* Script to extract subset [Denis] [#17](https://github.com/whole-cell-tutors/whole-cell-reduced/issues/17)
+* Script to extract subset [Denis] [#17](https://github.com/whole-cell-tutors/whole-cell-reduced/issues/17) [#21](https://github.com/whole-cell-tutors/whole-cell-reduced/issues/21)
 * TODO Include SBO terms in Translation and Protein Decay [#14](https://github.com/whole-cell-tutors/whole-cell-reduced/issues/14)
 * SBGN for translation/Decay [Tobias] [pending, waiting for SBO]
 * TODO parse initial amounts [#18](https://github.com/whole-cell-tutors/whole-cell-reduced/issues/18)

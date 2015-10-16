@@ -22,15 +22,15 @@ Photo: Pedro Mendes, 2015, CC-BY
 
 ## Software tools 
 The following software tools were used to generate the single modules of the reduces whole cell model. The links given point to the homepage of those tools, not necessarily to the specific version of the tool.
-* Antimony
-* BioUML
-* COPASI
-* CySBML
-* iBioSim
+* [Antimony](http://antimony.sourceforge.net/)
+* [BioUML](http://biouml.org/)
+* [COPASI](http://copasi.org/)
+* [CySBML](http://sourceforge.net/projects/cysbml/)
+* [iBioSim](http://www.async.ece.utah.edu/iBioSim/)
 * KappaPi (?)
 * Python
-* Roadrunner
-* SED-ML Web Tools
+* [Roadrunner (using libRoadRunner)](http://libroadrunner.org/)
+* [SED-ML Web Tools](bqfbergmann.dyndns.org/SED-ML_Web_Tools/)
 * [Tellurium](http://tellurium.analogmachine.org/)
-VANTED
+* [VANTED](http://vanted.org/)
   

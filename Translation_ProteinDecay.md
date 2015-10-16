@@ -12,6 +12,8 @@ Task [person working on this task] [status][due]
 
 ### Translation
 ![Translation reaction](https://github.com/whole-cell-tutors/whole-cell-reduced/blob/master/Translation/images/TranslationEquation.png)
+
+
 ![Rate Law in Translation reaction](https://github.com/whole-cell-tutors/whole-cell-reduced/blob/master/Translation/images/TranslationRateLaw.png)
 
 

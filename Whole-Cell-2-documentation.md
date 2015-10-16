@@ -19,3 +19,18 @@ The SSA model is now merged. It has on the order of 5000 reactions and we are re
 ## Whole Cell II -- Participants 
 ![Participants of Whole Cell 2 (Photo: Pedro Mendes, CC-BY)](https://e46ace00-a-62cb3a1a-s-sites.googlegroups.com/site/vwwholecellsummerschool/participants-whole-cell-ii/DSC_9030.JPG?attachauth=ANoY7crImyL8dj-kug3uVxpOWCPqSYWwlc5Yl0rw1eJBwYxnQ5DSHbXZ-M6xBBALQ5hfZglnlnD3S6lbkY47j74kpKMwlM9qbvsHem3E6QXQ3iv55LsfWQ1Ivn3McaBM6xdmPkFXf0HA4wVf9ssYUkx-h9hlQF2MnG7Rx-e--Xl9uvqOLbB7_lG9LUq-PcMcsaIHgujxBOY3D3Ki4F3MvW05E_bU5rT9twqtkL-NZg3SpNwK-GpsLfW801SZQQaF2gI7xbxwfaoF&attredirects=0) 
 Photo: Pedro Mendes, 2015, CC-BY
+
+## Software tools 
+The following software tools were used to generate the single modules of the reduces whole cell model. The links given point to the homepage of those tools, not necessarily to the specific version of the tool.
+* Antimony
+* BioUML
+* COPASI
+* CySBML
+* iBioSim
+* KappaPi (?)
+* Python
+* Roadrunner
+* SED-ML Web Tools
+* [Tellurium](http://tellurium.analogmachine.org/)
+VANTED
+  

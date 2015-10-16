@@ -8,6 +8,9 @@ Task [person working on this task] [status][due]
 * SBGN for translation/Decay [Tobias] [pending, waiting for SBO]
 * TODO parse initial amounts [#18](https://github.com/whole-cell-tutors/whole-cell-reduced/issues/18)
 * TODO set proper species:name & reaction:name in SBML files [#20](https://github.com/whole-cell-tutors/whole-cell-reduced/issues/20)
+* TODO make sure rate law in decay is correct [#24](https://github.com/whole-cell-tutors/whole-cell-reduced/issues/20)
+
+
 * TODOlater code parser for generic reaction
 
 ### Translation

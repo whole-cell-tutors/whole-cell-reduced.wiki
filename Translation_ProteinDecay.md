@@ -11,6 +11,8 @@ Task [person working on this task] [status][due]
 * TODOlater code parser for generic reaction
 
 ### Translation
+![Translation reaction](https://github.com/whole-cell-tutors/whole-cell-reduced/blob/master/Translation/images/TranslationEquation.png)
+![Rate Law in Translation reaction](https://github.com/whole-cell-tutors/whole-cell-reduced/blob/master/Translation/images/TranslationRateLaw.png)
 
 
 ##  How models are generated

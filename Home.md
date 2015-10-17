@@ -8,5 +8,5 @@ Please follow the links below to get to the documentation for each submodule and
 * [Metabolism](https://github.com/whole-cell-tutors/whole-cell-reduced/blob/master/Metabolism/README.md)
 * [Transcription / RNA Decay](https://github.com/whole-cell-tutors/whole-cell-reduced/wiki/Transcription_RNADecay)
 * [Translation / ProteinDecay](https://github.com/whole-cell-tutors/whole-cell-reduced/wiki/Translation_ProteinDecay)
-* [Protein Translocation](https://github.com/whole-cell-tutors/whole-cell-reduced/blob/master/ProteinTranslocation/README.md) 
+* [Protein Translocation](https://github.com/whole-cell-tutors/whole-cell-reduced/wiki/Protein-Translocation) 
 * [tRNAAminoacylation / MacromolecularComplexation](https://github.com/whole-cell-tutors/whole-cell-reduced/wiki/tRNAAminoacylation----MacromolecularComplexation)

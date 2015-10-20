@@ -3,6 +3,8 @@ Both events were funded by the Volkswagen Foundation.
 
 [General documentation of the workshop](https://github.com/whole-cell-tutors/whole-cell-reduced/wiki/Whole-Cell-2-documentation)
 
+[Summary of meeting notes from tele conferences](https://github.com/whole-cell-tutors/whole-cell-reduced/wiki/Whole-Cell-2-Tele-conferences)
+
 Please follow the links below to get to the documentation for each submodule and to learn how to generate the SBML code for them:
 
 * [Metabolism](https://github.com/whole-cell-tutors/whole-cell-reduced/blob/master/Metabolism/README.md)

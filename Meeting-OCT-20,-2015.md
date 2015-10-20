@@ -32,13 +32,6 @@ Then the transcription people should find out which transcripts need to be inclu
   * Answer: The problem was which SBO terms to use, and the ones from the SBGN PD specification are the right ones, as they will be needed for the visualization by Vanted later on. The spec describes which SBO terms to use for the glyphs, and the processes. 
 * Initial conditions 
 
-## Things we'd like to achieve next/for next TC -- 3rd November 2015. 
-  * Get submodels that correspond to the same proteins/genes included in the metabolic toy model. Possibly already have some simulation of this too.
-  * include SBO terms from SBGN specs.
-  * FTB: Pedro and Chris might not make it November 3rd, might have to postpone by a week to have them in there. Jonathan wanted to know whether the meeting will be there at the same time, i guess it will be unless the time is changed :) 
-  * Maybe we can do without Pedro and Chris next time? :x (as long as they reply mails, and join us in 4 weeks…)
-  * Time: Australia people were complaining, but I still think this is a good time for most people. Alternative suggestions welcome though. 
- 
 * Q: Standard (which parts of the model should be simulated with  FBA and which with SSA)
   * Q rephrased: “How do the simulators know which method to use for each reaction?” 
   * Dagmar: If we have sed-ml scripts, they will say so with a KiSA id.  
@@ -52,12 +45,24 @@ Then the transcription people should find out which transcripts need to be inclu
     * Is there an ‘isSolvedBy’ verb in use, or the equivalent here?
     * Dagmar: Didn't find one. Will check with Mike again (not that we could use them inside SBML though… not a bio- or model qualifier)
     * Expand SED-ML itself to be able to refer to a subset of a model.  (Could be used in conjunction with the above)
-
-    * Chris: Rule of thumb: Bounds implies FBA:  Write into some specification (the fba spec, presumably) that reactions without bounds are not to be solved by FBA.
+  * Chris: Rule of thumb: Bounds implies FBA:  Write into some specification (the fba spec, presumably) that reactions without bounds are not to be solved by FBA.
 (Basically, start expounding on how a ‘non-strict’ model is to be handled.)
     * Linear solver: http://lpsolve.sourceforge.net/5.5/free.htm 
     * Problem; no bounds after flattening, actually flatten does not remove bounds, so we should be fine (CJM)
 
+
+## What's next?
+  * **Get submodels** that correspond to the same proteins/genes included in the metabolic toy model. Possibly already have some simulation of this too.
+  * **include SBO terms** from SBGN specs.
+
+## Next TC
+  * FTB: Pedro and Chris might not make it November 3rd, might have to postpone by a week to have them in there. Jonathan wanted to know whether the meeting will be there at the same time, i guess it will be unless the time is changed :) 
+  * Maybe we can do without Pedro and Chris next time? :x (as long as they reply mails, and join us in 4 weeks…)
+  * Time: Australia people were complaining, but I still think this is a good time for most people. Alternative suggestions welcome though. 
+
+
+
+ 
 ## Further notes from people
 
 Glycolysis extracted from metabolism: ~10% of metabolism

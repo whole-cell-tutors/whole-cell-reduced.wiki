@@ -7,8 +7,6 @@ Task [person working on this task] [status][due]
 * TODO Include SBO terms in Translation and Protein Decay [#14](https://github.com/whole-cell-tutors/whole-cell-reduced/issues/14)
 * SBGN for translation/Decay [Tobias] [pending, waiting for SBO]
 * TODO parse initial amounts [#18](https://github.com/whole-cell-tutors/whole-cell-reduced/issues/18)
-* TODO set proper species:name & reaction:name in SBML files [#20](https://github.com/whole-cell-tutors/whole-cell-reduced/issues/20)
-* TODO make sure rate law in decay is correct [#24](https://github.com/whole-cell-tutors/whole-cell-reduced/issues/20)
 * TODO Check whether Protein complex degradation (see todos in  formula is present in the code)
 
 * TODOlater code parser for generic reaction

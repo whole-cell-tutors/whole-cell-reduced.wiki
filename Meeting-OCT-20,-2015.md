@@ -55,7 +55,7 @@ Then the transcription people should find out which transcripts need to be inclu
   * **Get submodels** that correspond to the same proteins/genes included in the metabolic toy model. Possibly already have some simulation of this too.
   * **include SBO terms** from SBGN specs.
 
-## Next TC: 3 Nov
+## Next TC: Nov 3
   * FTB: Pedro and Chris might not make it November 3rd, might have to postpone by a week to have them in there. Jonathan wanted to know whether the meeting will be there at the same time, i guess it will be unless the time is changed :) 
   * Maybe we can do without Pedro and Chris next time? :x (as long as they reply mails, and join us in 4 weeks…)
   * Time: Australia people were complaining, but I still think this is a good time for most people. Alternative suggestions welcome though. 

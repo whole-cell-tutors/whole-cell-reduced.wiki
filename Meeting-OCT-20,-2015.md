@@ -4,8 +4,6 @@ Participants: Dagmar (just Google), Chris, Pedro, James, Jonathan, Paulo, Denis,
 
 Location: Zoom
 
-### TOPs
-
 ## Zoom:
 
 Dagmar: do you have an android or apple phone? Zoom would work there… No :(` well, we should not use zoom then… still need a solution for this.

@@ -29,7 +29,7 @@ ProteinTranslocation model represents the translocation of each protein monomer 
 
 ## Building the model (how script works)
 1. Go to [`src`](https://github.com/whole-cell-tutors/whole-cell-reduced/tree/master/ProteinTranslocation/src) folder
-2. Run `javac AntimonyBuilder.java Reaction.java Species.java` to compile script (if one of these files is changed it might be compiled again)
+2. Run `javac *.java` to compile script (if one of these files is changed it might be compiled again)
 3. Run `java -classpath . AntimonyBuilder [resultFilePath] [modelName] [pathToFileWithAllowableNames]`. Script will write Antimony model named as `modelName` parameter (_optional_) or `ProteinTranslocation` (_by default_) in the file specified by the `resultFilePath` parameter (_optional_). By default antimony file will be saved in the root folder [`whole-cell-reduced\ProteinTranslocation`](https://github.com/whole-cell-tutors/whole-cell-reduced/tree/master/ProteinTranslocation) with name `ProteinTranslocation.txt`. Also there is a possibility to create model with given subset of species presented. To set path to the file with species names subset the 3rd parameter `pathToFileWithAllowableNames` (_optional_) should be set.<br>
 **Note:** if you want to use, e.g., `modelName` parameter, `resultFilePath` parameter must be set. To use `pathToFileWithAllowableNames` parameter one must set both `modelName` and `resultFilePath` parameters.
 4. Use something to generate SBML file from the created Antimony. I use [BioUML](http://wiki.biouml.org/index.php/BioUML_wiki) to do it.

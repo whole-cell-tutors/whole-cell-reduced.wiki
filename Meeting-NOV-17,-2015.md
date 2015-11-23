@@ -7,7 +7,7 @@ Location: Hangout
 ### Report
 
 Dagmar: 
-* the initial SBGN maps for the generic reactions are [[on github now]]() (done by Tobias and Vasundra)
+* the initial SBGN maps for the generic reactions are [on github now](https://github.com/whole-cell-tutors/whole-cell-reduced/tree/master/VisualisationGenericReactions) (done by Tobias and Vasundra)
 
 Ilya:
 * uploaded toy model to github

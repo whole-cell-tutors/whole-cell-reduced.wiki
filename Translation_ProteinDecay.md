@@ -3,11 +3,11 @@ Here there is additional information on files in [Translation](https://github.co
 
 ## TODO list
 Task [person working on this task] [status][due]
-- [ ] Script to extract subset [Denis] [#17](https://github.com/whole-cell-tutors/whole-cell-reduced/issues/17) [#21](https://github.com/whole-cell-tutors/whole-cell-reduced/issues/21)
-- [ ] Include SBO terms in Translation and Protein Decay [#14](https://github.com/whole-cell-tutors/whole-cell-reduced/issues/14)
+- [x] Script to extract subset [Denis] [#17](https://github.com/whole-cell-tutors/whole-cell-reduced/issues/17) [#21](https://github.com/whole-cell-tutors/whole-cell-reduced/issues/21)
+- [x] Include SBO terms in Translation and Protein Decay [#14](https://github.com/whole-cell-tutors/whole-cell-reduced/issues/14)
 - [ ] SBGN for translation/Decay [Tobias] [pending, waiting for SBO]
 - [x] Parse initial amounts [#19](https://github.com/whole-cell-tutors/whole-cell-reduced/issues/19)
-- [ ] Check # of tRNAs in each reaction [#28](https://github.com/whole-cell-tutors/whole-cell-reduced/issues/28)
+- [x] Check # of tRNAs in each reaction [#28](https://github.com/whole-cell-tutors/whole-cell-reduced/issues/28)
 - [ ] Check whether Protein complex degradation (see todos in formula is present in the code)
 - [ ] TODOlater: code parser for generic reaction
 

@@ -2,7 +2,7 @@
 Here there is additional information on files in [Translation](https://github.com/whole-cell-tutors/whole-cell-reduced/tree/master/Translation) and [ProteinDecay](https://github.com/whole-cell-tutors/whole-cell-reduced/tree/master/ProteinDecay) folders. Assumptions and kinetic equations are describes in this [Google doc](https://docs.google.com/document/d/1grL-bWgBCB-ClEynaPf30o72XefrWyZwJN-TXorJR3c/edit#).
 
 ## TODO list
-Task [person working on this task] [status][due]
+Task [assignee][status][due]
 - [ ] Check whether Protein complex degradation (see todos in formula is present in the code)
 
 ### Translation

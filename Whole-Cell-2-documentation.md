@@ -26,7 +26,7 @@ The following software tools were used to generate the single modules of the red
 * [Antimony](http://antimony.sourceforge.net/)
 * [BioUML](http://biouml.org/)
 * [COPASI](http://copasi.org/)
-* [CySBML](http://sourceforge.net/projects/cysbml/)
+* [cy3sbml](https://github.com/matthiaskoenig/cy3sbml/)
 * [iBioSim](http://www.async.ece.utah.edu/iBioSim/)
 * KappaPi (?)
 * Python
